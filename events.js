@@ -7,3 +7,20 @@ const methodThreeButton = document.querySelector("#method-three");
 methodThreeButton.addEventListener("click", () => {
   alert("Hello World");
 });
+
+// The event object. The browser hands the callback an object describing what happened.
+// e.target is the node that was clicked.
+const paintButton = document.querySelector("#paint-me");
+paintButton.addEventListener("click", (e) => {
+  console.log(e.target);
+  e.target.style.background = "blue";
+});
+
+// A group of nodes. querySelectorAll returns a NodeList, which looks like an array
+// and has forEach, but is missing most other array methods.
+const groupButtons = document.querySelectorAll("#group button");
+groupButtons.forEach((button) => {
+  button.addEventListener("click", () => {
+    alert(button.id);
+  });
+});
