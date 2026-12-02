@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <script src="events.js" defer></script>
+  </head>
+  <body>
+    <h1>Events</h1>
+
+    <h2>Three ways to listen for a click</h2>
+    <!-- Method 1. The handler lives in the HTML attribute. -->
+    <button onclick="alert('Hello World')">Method 1</button>
+    <!-- Method 2. The handler is set as the onclick property in events.js. -->
+    <button id="method-two">Method 2</button>
+    <!-- Method 3. The handler is attached with addEventListener in events.js. -->
+    <button id="method-three">Method 3</button>
+  </body>
+</html>
