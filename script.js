@@ -6,3 +6,9 @@ content.classList.add("content");
 content.textContent = "This is the glorious text-content!";
 
 container.appendChild(content);
+
+// Exercise 1. A red paragraph.
+const redParagraph = document.createElement("p");
+redParagraph.textContent = "Hey I'm red!";
+redParagraph.style.color = "red";
+container.appendChild(redParagraph);
