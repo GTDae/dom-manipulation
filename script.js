@@ -12,3 +12,9 @@ const redParagraph = document.createElement("p");
 redParagraph.textContent = "Hey I'm red!";
 redParagraph.style.color = "red";
 container.appendChild(redParagraph);
+
+// Exercise 2. A blue h3.
+const blueHeading = document.createElement("h3");
+blueHeading.textContent = "I'm a blue h3!";
+blueHeading.style.color = "blue";
+container.appendChild(blueHeading);
