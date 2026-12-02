@@ -31,7 +31,34 @@
     </ul>
 
     <script>
+      const list = document.querySelector("ul");
+      const input = document.querySelector("input");
+      const addButton = document.querySelector("button");
 
+      addButton.addEventListener("click", (event) => {
+        // The button sits inside a form, and a form button reloads the page by default.
+        event.preventDefault();
+
+        const itemName = input.value;
+        input.value = "";
+
+        const listItem = document.createElement("li");
+        const itemText = document.createElement("span");
+        const deleteButton = document.createElement("button");
+
+        listItem.appendChild(itemText);
+        itemText.textContent = itemName;
+        listItem.appendChild(deleteButton);
+        deleteButton.textContent = "Delete";
+        list.appendChild(listItem);
+
+        deleteButton.addEventListener("click", () => {
+          list.removeChild(listItem);
+        });
+
+        // Cursor back in the box, ready for the next item.
+        input.focus();
+      });
     </script>
   </body>
 </html>
